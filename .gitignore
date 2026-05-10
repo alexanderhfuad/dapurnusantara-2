@@ -1,0 +1,31 @@
+.DS_Store
+Thumbs.db
+
+# Laravel environment
+laravel/.env
+laravel/.env.*
+!laravel/.env.example
+
+# Composer dependencies
+laravel/vendor/
+
+# Laravel runtime files
+laravel/storage/*.key
+laravel/storage/logs/*
+!laravel/storage/logs/.gitignore
+laravel/storage/framework/cache/*
+!laravel/storage/framework/cache/.gitignore
+laravel/storage/framework/sessions/*
+!laravel/storage/framework/sessions/.gitignore
+laravel/storage/framework/testing/*
+!laravel/storage/framework/testing/.gitignore
+laravel/storage/framework/views/*
+!laravel/storage/framework/views/.gitignore
+
+# Laravel bootstrap cache
+laravel/bootstrap/cache/*
+!laravel/bootstrap/cache/.gitignore
+
+# Editor / IDE
+.idea/
+.vscode/

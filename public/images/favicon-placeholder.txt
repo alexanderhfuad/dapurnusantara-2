@@ -1,0 +1,9 @@
+<!-- This is a placeholder for favicon.ico
+In a real project, you would create actual favicon files:
+- favicon.ico (16x16, 32x32)
+- favicon-16x16.png
+- favicon-32x32.png
+- apple-touch-icon.png
+- android-chrome-192x192.png
+- android-chrome-512x512.png
+-->
