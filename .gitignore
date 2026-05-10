@@ -8,6 +8,7 @@ laravel/.env.*
 
 # Composer dependencies
 laravel/vendor/
+laravel/node_modules/
 
 # Laravel runtime files
 laravel/storage/*.key
@@ -25,6 +26,11 @@ laravel/storage/framework/views/*
 # Laravel bootstrap cache
 laravel/bootstrap/cache/*
 !laravel/bootstrap/cache/.gitignore
+
+# Frontend build output
+public_html/build/
+laravel/public/build/
+public/
 
 # Editor / IDE
 .idea/
